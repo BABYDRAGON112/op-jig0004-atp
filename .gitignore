@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local / machine-specific
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Optional: uncomment to keep generated run logs out of GitHub
+# OUT/Runs/
+# OUT/Logs/
+OUT/HW/PCB_Project - ACU-EB-0044-ccc.zip
